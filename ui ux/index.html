@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berkah Laundry | Marketplace Laundry</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#" class="logo">Berkah<span>Laundry.</span></a>
+
+            <nav>
+                <a href="#home">Beranda</a>
+                <a href="#layanan">Layanan</a>
+                <a href="#toko">Toko Laundry</a>
+                <a href="#tentang">Tentang</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="btn-cart" id="cartBtn">
+                   🛒 Keranjang 
+                    <span id="cartCount">0</span>
+                </button>
+
+                <button class="btn-cart" id="historyBtn">
+                    📋 Riwayat
+                </button>
+
+                <button class="btn-login" id="loginBtn">Masuk</button>
+                <button class="btn-register" id="registerBtn">Daftar</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="eyebrow">LAUNDRY JADI LEBIH MUDAH</span>
+                    <h1>Pakaian Bersih,<br>Hidup Lebih <span>Praktis.</span></h1>
+                    <p>
+                        Temukan layanan laundry terpercaya di sekitarmu.
+                        Pilih layanan, cek harga, dan pesan dengan mudah.
+                    </p>
+                    <a href="#toko" class="btn-primary">Temukan Laundry</a>
+                </div>
+
+                <div class="hero-image">
+                    <img src="picture/cuci-setrika.jpeg" alt="Layanan laundry">
+                </div>
+            </div>
+        </section>
+
+        <!-- KEUNGGULAN -->
+        <section class="advantages container">
+            <div class="advantage-card">
+                <span>✦</span>
+                <div>
+                    <h3>Mudah Ditemukan</h3>
+                    <p>Pilih toko laundry sesuai kebutuhan.</p>
+                </div>
+            </div>
+
+            <div class="advantage-card">
+                <span>✓</span>
+                <div>
+                    <h3>Harga Transparan</h3>
+                    <p>Lihat informasi harga layanan.</p>
+                </div>
+            </div>
+
+            <div class="advantage-card">
+                <span>⌂</span>
+                <div>
+                    <h3>Antar Jemput</h3>
+                    <p>Lebih praktis tanpa harus keluar.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LAYANAN -->
+        <section class="services section-padding" id="layanan">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">PILIH SESUAI KEBUTUHAN</span>
+                    <h2>Layanan Laundry</h2>
+                    <p>Berbagai pilihan layanan untuk pakaian dan barang kesayanganmu.</p>
+                </div>
+
+                <div class="service-grid">
+                    <div class="service-card">
+                        <img src="picture/cuci-kering.jpeg" alt="Cuci kering">
+                        <h3>Cuci Kering</h3>
+                        <p>Pakaian bersih dan siap digunakan.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="picture/cuci-setrika.jpeg" alt="Cuci setrika">
+                        <h3>Cuci Setrika</h3>
+                        <p>Pakaian bersih, rapi, dan wangi.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="picture/cuci-sepatu.jpeg" alt="Cuci sepatu">
+                        <h3>Cuci Sepatu</h3>
+                        <p>Perawatan sepatu agar tetap bersih.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="picture/cuci-selimut.jpeg" alt="Cuci selimut">
+                        <h3>Cuci Selimut</h3>
+                        <p>Membersihkan barang berukuran besar.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="picture/cuci-boneka.jpeg" alt="Cuci boneka">
+                        <h3>Cuci Boneka</h3>
+                        <p>Membersihkan boneka kesayangan.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="picture/jasa-setrika.jpeg" alt="Jasa setrika">
+                        <h3>Jasa Setrika</h3>
+                        <p>Pakaian rapi tanpa perlu menyetrika sendiri.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- KERANJANG BELANJA -->
+<section class="cart-section section-padding" id="keranjang">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">PESANAN KAMU</span>
+            <h2>Keranjang Belanja</h2>
+            <p>Periksa kembali layanan laundry yang ingin kamu pesan.</p>
+        </div>
+
+        <div id="cartItems">
+            <p>Keranjang kamu masih kosong.</p>
+        </div>
+
+        <div class="cart-total">
+            <h3>Total Pesanan:</h3>
+            <h3 id="cartTotal">Rp 0</h3>
+        </div>
+
+        <button type="button" class="btn-primary" id="checkoutBtn">
+            Lanjut Checkout
+        </button>
+    </div>
+</section>
+
+<!-- HALAMAN CHECKOUT -->
+<section class="checkout-section section-padding" id="checkout">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">SELESAIKAN PESANAN</span>
+            <h2>Checkout Pesanan</h2>
+            <p>Isi data diri dan informasi pengambilan laundry kamu.</p>
+        </div>
+
+        <form id="checkoutForm" class="checkout-form">
+            <label for="customerName">Nama Lengkap</label>
+            <input type="text" id="customerName" placeholder="Masukkan nama lengkap" required>
+
+            <label for="customerPhone">Nomor HP / WhatsApp</label>
+            <input type="tel" id="customerPhone" placeholder="Contoh: 081234567890" required>
+
+            <label for="customerAddress">Alamat Lengkap</label>
+            <textarea id="customerAddress" placeholder="Masukkan alamat lengkap" required></textarea>
+
+            <label for="pickupMethod">Metode Layanan</label>
+            <select id="pickupMethod" required>
+                <option value="">Pilih metode layanan</option>
+                <option value="Antar Jemput">Antar Jemput</option>
+                <option value="Antar Sendiri">Antar Sendiri ke Laundry</option>
+            </select>
+
+            <label for="customerNotes">Catatan Pesanan (Opsional)</label>
+            <textarea id="customerNotes" placeholder="Contoh: pakaian dipisah berdasarkan warna"></textarea>
+
+            <button type="submit" class="btn-primary">
+                Buat Pesanan
+            </button>
+        </form>
+    </div>
+</section>
+
+<!-- RIWAYAT PESANAN -->
+<section class="history-section section-padding" id="riwayat">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">PESANAN KAMU</span>
+            <h2>Riwayat Pesanan</h2>
+            <p>Pantau perkembangan layanan laundry kamu.</p>
+        </div>
+
+        <div id="orderHistory">
+            <div class="empty-history">
+                <span>🧺</span>
+                <h3>Belum Ada Pesanan</h3>
+                <p>Pesanan yang kamu buat akan muncul di sini.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+        <!-- TOKO LAUNDRY -->
+        <section class="store-section section-padding" id="toko">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">MITRA LAUNDRY</span>
+                    <h2>Temukan Toko Laundry</h2>
+                    <p>Pilih toko laundry berdasarkan lokasi dan kebutuhanmu.</p>
+                </div>
+
+                <div class="store-tools">
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Cari nama toko atau layanan..."
+                    >
+
+                    <select id="sortSelect">
+                        <option value="rekomendasi">Rekomendasi</option>
+                        <option value="terdekat">Jarak terdekat</option>
+                        <option value="rating">Rating tertinggi</option>
+                        <option value="harga">Harga termurah</option>
+                    </select>
+                </div>
+
+                <div class="category-list">
+                    <button class="category-btn active" data-category="all">Semua</button>
+                    <button class="category-btn" data-category="kiloan">Kiloan</button>
+                    <button class="category-btn" data-category="satuan">Satuan</button>
+                    <button class="category-btn" data-category="sepatu">Sepatu</button>
+                    <button class="category-btn" data-category="express">Express</button>
+                    <button class="category-btn" data-category="antar-jemput">Antar Jemput</button>
+                </div>
+
+                <div class="store-grid" id="storeGrid"></div>
+            </div>
+        </section>
+
+        <!-- TENTANG -->
+        <section class="about-section section-padding" id="tentang">
+            <div class="container about-content">
+                <div>
+                    <span class="eyebrow">TENTANG BERKAH LAUNDRY</span>
+                    <h2>Solusi Laundry dalam Satu Platform</h2>
+                    <p>
+                        Berkah Laundry membantu pengguna menemukan berbagai
+                        pilihan layanan laundry dengan informasi toko, harga,
+                        dan layanan yang mudah dipahami.
+                    </p>
+                </div>
+                <div class="about-highlight">
+                    <h3>Lebih Praktis</h3>
+                    <p>Temukan layanan laundry yang sesuai dengan kebutuhanmu.</p>
+                </div>
+            </div>
+        </section>
+        <!-- DASHBOARD ADMIN -->
+<section class="admin-section section-padding" id="admin">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">PANEL PENGELOLAAN</span>
+            <h2>Dashboard Admin</h2>
+            <p>Kelola dan pantau pesanan pelanggan Berkah Laundry.</p>
+        </div>
+
+        <div class="admin-stats">
+            <div class="admin-stat-card">
+                <h3>Total Pesanan</h3>
+                <p id="totalOrders">0</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3>Sedang Diproses</h3>
+                <p id="processingOrders">0</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3>Siap Diambil</h3>
+                <p id="readyOrders">0</p>
+            </div>
+        </div>
+
+        <div class="admin-order-list">
+            <h3>Daftar Pesanan Pelanggan</h3>
+            <div id="adminOrders">
+                <p>Belum ada pesanan masuk.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+<!-- MODAL INFORMASI -->
+<div class="modal" id="infoModal">
+    <div class="modal-content">
+        <button class="modal-close" id="closeModal">&times;</button>
+
+        <h2 id="modalTitle">Informasi</h2>
+
+        <div id="modalBody">
+            <p>Informasi akan ditampilkan di sini.</p>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <div>
+            <a href="#" class="logo">Berkah<span>Laundry.</span></a>
+            <p>Solusi layanan laundry yang praktis dan mudah.</p>
+        </div>
+
+        <div>
+            <h3>Navigasi</h3>
+            <a href="#home">Beranda</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#toko">Toko Laundry</a>
+            <a href="#tentang">Tentang</a>
+        </div>
+
+        <div>
+            <h3>Layanan</h3>
+            <p>Cuci Kering</p>
+            <p>Cuci Setrika</p>
+            <p>Cuci Sepatu</p>
+            <p>Jasa Setrika</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Berkah Laundry. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
